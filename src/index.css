@@ -1,0 +1,17 @@
+/* src/index.css */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif; /* Standard readable font */
+  background-color: white;       /* Force white background */
+  color: black;                  /* Force black text */
+}
+
+/* Make links look normal (no underline unless hovered) */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+* {
+  box-sizing: border-box; /* Helps with alignment */
+}
